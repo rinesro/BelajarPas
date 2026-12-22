@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kebijakan Privasi | BelajarPas</title>
+  <meta name="description" content="Data apa yang diminta BelajarPas, untuk apa, dan bagaimana data itu disimpan.">
+  <meta name="theme-color" content="#602373">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="hal-artikel" data-halaman="privasi">
+  <!-- Dimuat paling awal: pemeriksaan izin berjalan sebelum isi halaman tampil -->
+  <script src="js/state.js"></script>
+  <script src="js/navigasi.js"></script>
+  <a class="lewati" href="#konten">Lewati ke konten</a>
+
+  <header class="header">
+    <div class="wadah">
+      <a class="logo" href="index.html"><span class="logo-tanda" aria-hidden="true">B</span>BelajarPas</a>
+      <nav class="nav-utama" aria-label="Navigasi utama"><a class="nav-link" href="index.html">Beranda</a><a class="nav-link" href="tentang.html">Tentang</a><a class="nav-link" href="privasi.html" aria-label="Kebijakan Privasi" aria-current="page">Privasi</a></nav>
+    </div>
+  </header>
+
+  <main id="konten">
+    <!-- Kepala halaman: sama dengan Tentang -->
+    <section class="hero-halaman hero-artikel" aria-labelledby="judul-halaman">
+      <div class="wadah">
+        <h1 id="judul-halaman">Kebijakan Privasi</h1>
+        <p class="kepala-meta">Terakhir diperbarui: 20 Desember 2026</p>
+        <p class="kepala-meta">Disusun mengikuti prinsip Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi.</p>
+      </div>
+    </section>
+
+    <!-- Isi: daftar isi dan artikel. Di desktop menjadi dua kolom, di HP dan tablet bertumpuk. -->
+    <div class="tata-artikel">
+      <nav class="daftar-isi" aria-labelledby="judul-daftar-isi">
+        <details class="daftar-isi-lipat">
+          <summary class="daftar-isi-judul" id="judul-daftar-isi">Di halaman ini <span class="daftar-isi-jumlah">(6 bagian)</span></summary>
+          <ol>
+            <li><a href="#judul-siapa">Siapa yang meminta data</a></li>
+            <li><a href="#judul-data">Data yang diminta</a></li>
+            <li><a href="#judul-tujuan">Tujuan penggunaan</a></li>
+            <li><a href="#judul-simpan">Penyimpanan</a></li>
+            <li><a href="#judul-tracking">Tracking</a></li>
+            <li><a href="#judul-hak">Hakmu</a></li>
+          </ol>
+        </details>
+      </nav>
+
+      <div class="artikel">
+      <section aria-labelledby="judul-siapa">
+        <h2 id="judul-siapa">Siapa yang meminta data</h2>
+        <p>BelajarPas adalah produk fiktif yang dibuat oleh Sandhika Hamzah sebagai tugas Tes Keahlian LKP Grafologi Indonesia. Website ini bukan layanan komersial.</p>
+      </section>
+
+      <section aria-labelledby="judul-data">
+        <h2 id="judul-data">Data yang diminta</h2>
+        <ul class="daftar-artikel">
+          <li><strong>Nama</strong></li>
+          <li><strong>Email</strong></li>
+        </ul>
+        <p>Jawaban kuismu juga disimpan sementara supaya progres tidak hilang saat halaman dimuat ulang.</p>
+      </section>
+
+      <section aria-labelledby="judul-tujuan">
+        <h2 id="judul-tujuan">Tujuan penggunaan</h2>
+        <ul class="daftar-artikel">
+          <li><strong>Nama</strong> dipakai untuk menyapamu di halaman hasil.</li>
+          <li><strong>Email</strong> hanya dicek formatnya, lalu tidak dipakai untuk apa pun.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="judul-simpan">
+        <h2 id="judul-simpan">Penyimpanan</h2>
+        <ul class="daftar-artikel">
+          <li>Tidak ada data yang dikirim ke server. Semua proses berjalan di browsermu.</li>
+          <li>Nama dan jawaban kuis tersimpan sementara di browser (sessionStorage) dan otomatis terhapus saat kamu keluar dari halaman kuis atau hasil, menutup tab, atau menekan "Ulangi Kuis".</li>
+          <li>Email tidak disimpan di mana pun.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="judul-tracking">
+        <h2 id="judul-tracking">Tracking</h2>
+        <p>Website ini mencatat event kunjungan (misalnya halaman dibuka, kuis dimulai, dan hasil dilihat) serta sumber kunjungan dari parameter UTM di alamat, seperti asal iklan atau tautan yang dibagikan. Pencatatan ini tidak pernah menyertakan nama atau email.</p>
+        <p>Di versi demo ini, event hanya ditampilkan di console browser dan tidak dikirim ke mana pun. Website ini tidak memakai cookie.</p>
+      </section>
+
+      <section aria-labelledby="judul-hak">
+        <h2 id="judul-hak">Hakmu</h2>
+        <p>Kamu bisa menghapus semua data kapan saja dengan keluar dari halaman kuis atau hasil, menutup tab browser, atau menekan "Ulangi Kuis" di halaman hasil. Kamu juga boleh tidak melanjutkan kuis kapan pun.</p>
+      </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wadah">
+      <p class="footer-catatan">BelajarPas adalah produk fiktif untuk keperluan tes.</p>
+    </div>
+  </footer>
+
+  <script src="js/tracking.js"></script>
+  <script src="js/daftar-isi.js" defer></script>
+</body>
+</html>

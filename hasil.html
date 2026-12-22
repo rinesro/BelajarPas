@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hasil Kuis | BelajarPas</title>
+  <meta name="description" content="Hasil preferensi belajarmu beserta tips singkat dan saran belajar dari penelitian.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#602373">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="hal-baca" data-halaman="hasil">
+  <!-- Dimuat paling awal: pemeriksaan izin berjalan sebelum isi halaman tampil -->
+  <script src="js/state.js"></script>
+  <script src="js/navigasi.js"></script>
+  <a class="lewati" href="#konten">Lewati ke konten</a>
+
+  <header class="header">
+    <div class="wadah">
+      <a class="logo" href="index.html"><span class="logo-tanda" aria-hidden="true">B</span>BelajarPas</a>
+      <!-- Header ringkas: satu jalan keluar. Tentang tetap bisa dibuka dari "Cara penilaian dan dasar penelitian" di tab baru -->
+      <a class="nav-link nav-ringkas" href="index.html"><svg class="ikon-nav" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>Kembali ke Beranda</a>
+    </div>
+  </header>
+
+  <!-- Konten disembunyikan sampai hasil berhasil dibaca (HS-01) -->
+  <main id="konten" class="hal-hasil-latar" hidden>
+    <div class="latar-hero" aria-hidden="true"></div>
+    <div class="wadah hasil-wadah">
+      <!-- Kartu sorotan kuning. Atribut data-preferensi diisi oleh hasil.js untuk memilih ikon. -->
+      <section class="kartu-sorot hasil-kepala" aria-labelledby="nama-preferensi">
+        <div class="ikon-preferensi" aria-hidden="true">
+          <span class="ikon-bulat ikon-hasil" data-ikon="visual"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span>
+          <span class="ikon-bulat ikon-hasil" data-ikon="auditori"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M6 9a6 6 0 0 1 12 0c0 3-2 4-3 5.5S14 18 12 19.5 8 20 8 18"/><path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 1.5-1.5 2-1.5 3"/></svg></span>
+          <span class="ikon-bulat ikon-hasil" data-ikon="kinestetik"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11"/><path d="M11 10.5V4.5a1.5 1.5 0 0 1 3 0V11"/><path d="M14 10.5V6a1.5 1.5 0 0 1 3 0v7a7 7 0 0 1-7 7h-.5a6 6 0 0 1-4.6-2.2L3 15.5a1.6 1.6 0 0 1 2.4-2.1L8 16"/></svg></span>
+        </div>
+        <p class="hasil-label">Preferensi belajarmu:</p>
+        <h1 class="hasil-nama" id="nama-preferensi"></h1>
+        <div class="hasil-desk" id="deskripsi"></div>
+      </section>
+
+      <div class="kartu hasil-isi">
+        <section class="hasil-blok" aria-labelledby="judul-tips">
+          <h2 id="judul-tips">Tips belajar untukmu</h2>
+          <div id="wadah-tips"></div>
+        </section>
+
+        <section class="hasil-blok" aria-labelledby="judul-saran">
+          <h2 id="judul-saran">Cara belajar yang terbukti efektif</h2>
+          <ul class="daftar-tips daftar-saran" id="daftar-saran"></ul>
+        </section>
+
+        <div class="aksi">
+          <a class="btn btn-utama" id="btn-bagikan" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.6c0 3.1 2.6 6.4 6.2 6.4l.9-1.6-2-1-1 .8c-1.1-.5-2.2-1.6-2.7-2.7l.8-1-1-2L9 8.6z" fill="currentColor" stroke="none"/></svg>Bagikan ke WhatsApp</a>
+          <button type="button" class="btn btn-kedua" id="btn-ulangi">Ulangi Kuis</button>
+        </div>
+
+        <div class="kotak-info kotak-disclaimer">
+          <svg class="ikon-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><path d="M12 7.6v.1" stroke-width="2.6"/></svg>
+          <div>
+            <p class="disclaimer" id="disclaimer"></p>
+            <a class="aksi-link" href="tentang.html" target="_blank" rel="noopener">Cara penilaian dan dasar penelitian</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wadah">
+      <p class="footer-catatan">BelajarPas adalah produk fiktif untuk keperluan tes.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/tracking.js"></script>
+  <script src="js/hasil.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BelajarPas: Kuis Gaya Belajar 3 Menit</title>
+  <meta name="description" content="Kenali cara belajar yang paling nyaman buatmu dalam 3 menit. Jawab 8 pertanyaan singkat dan dapatkan tips belajar sesuai preferensimu. Gratis, tanpa akun.">
+  <meta name="theme-color" content="#602373">
+
+  <!-- Open Graph: setelah online di Vercel, ganti og:image dan og:url dengan alamat lengkap (https://...) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BelajarPas">
+  <meta property="og:title" content="BelajarPas: Kenali cara belajar yang paling nyaman buatmu">
+  <meta property="og:description" content="Jawab 8 pertanyaan singkat dan dapatkan tips belajar yang sesuai dengan preferensimu. Gratis, 3 menit, tanpa akun.">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="id_ID">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="hal-landing" data-halaman="beranda">
+  <!-- Dimuat paling awal: pemeriksaan izin berjalan sebelum isi halaman tampil -->
+  <script src="js/state.js"></script>
+  <script src="js/navigasi.js"></script>
+  <a class="lewati" href="#konten">Lewati ke konten</a>
+
+  <header class="header">
+    <div class="wadah">
+      <a class="logo" href="index.html" aria-current="page"><span class="logo-tanda" aria-hidden="true">B</span>BelajarPas</a>
+      <nav class="nav-utama" aria-label="Navigasi utama"><a class="nav-link" href="index.html" aria-current="page">Beranda</a><a class="nav-link" href="tentang.html">Tentang</a><a class="nav-link" href="privasi.html" aria-label="Kebijakan Privasi">Privasi</a></nav>
+    </div>
+  </header>
+
+  <main id="konten">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="judul-hero">
+      <div class="wadah">
+        <h1 id="judul-hero">Kenali <span class="sorot">cara belajar<svg class="sorot-garis" viewBox="0 0 200 16" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M3 11C50 4 140 3 197 9" fill="none" stroke="#FBBE0E" stroke-width="7" stroke-linecap="round"/></svg></span> yang paling nyaman buatmu</h1>
+        <p class="hero-sub">8 pertanyaan, sekitar 3 menit. Gratis, tanpa akun.</p>
+        <a class="btn btn-utama btn-hero" href="kuis.html" data-event="StartQuiz" data-mulai-kuis>Cek Preferensi Belajarmu<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </section>
+
+    <!-- Masalah -->
+    <section class="bagian" aria-labelledby="judul-masalah">
+      <div class="wadah">
+        <h2 id="judul-masalah" class="bagian-judul">Sudah belajar lama, tapi materinya cepat lupa?</h2>
+        <p class="bagian-teks">Bisa jadi karena kamu belajar dengan satu cara saja, misalnya <mark class="stabilo">membaca ulang</mark>. Kenali cara yang paling nyaman buatmu, lalu coba cara belajar yang terbukti efektif.</p>
+      </div>
+    </section>
+
+    <!-- Manfaat -->
+    <section class="bagian bagian-lavender" aria-labelledby="judul-manfaat">
+      <div class="wadah">
+        <h2 id="judul-manfaat" class="bagian-judul">Yang kamu dapatkan</h2>
+        <div class="kartu-grid">
+          <article class="kartu kartu-manfaat">
+            <span class="ikon-bulat" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/></svg></span>
+            <div>
+              <h3>Preferensi belajarmu</h3>
+              <p>Visual, auditori, atau kinestetik.</p>
+            </div>
+          </article>
+          <article class="kartu kartu-manfaat">
+            <span class="ikon-bulat" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.1 1 1.8V16h5v-.3c0-.7.4-1.4 1-1.8A6 6 0 0 0 12 3z"/></svg></span>
+            <div>
+              <h3>Tips singkat yang pas</h3>
+              <p>Tips praktis sesuai preferensimu.</p>
+            </div>
+          </article>
+          <article class="kartu kartu-manfaat">
+            <span class="ikon-bulat" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5z"/><path d="M4 19a2 2 0 0 1 2-2h13"/></svg></span>
+            <div>
+              <h3>Saran dari penelitian</h3>
+              <p>Cara belajar yang terbukti efektif untuk semua orang.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cara kerja -->
+    <section class="bagian" aria-labelledby="judul-cara">
+      <div class="wadah">
+        <h2 id="judul-cara" class="bagian-judul">Cara kerjanya</h2>
+        <!-- Garis penghubung antarlangkah dibuat dengan pseudo-element CSS -->
+        <ol class="langkah">
+          <li><span class="langkah-judul"><strong>Jawab 8 pertanyaan</strong></span></li>
+          <li><span class="langkah-judul"><strong>Isi nama dan email</strong></span></li>
+          <li><span class="langkah-judul"><strong>Lihat hasil dan tips</strong></span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Ajakan penutup -->
+    <section class="bagian" aria-labelledby="judul-penutup">
+      <div class="wadah">
+        <div class="kartu-sorot penutup">
+        <h2 id="judul-penutup">Siap mengenal cara belajarmu?</h2>
+        <a class="btn btn-utama btn-hero" href="kuis.html" data-event="StartQuiz" data-mulai-kuis>Cek Preferensi Belajarmu<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wadah">
+      <p class="footer-catatan">BelajarPas adalah produk fiktif untuk keperluan tes.</p>
+    </div>
+  </footer>
+
+  <script src="js/tracking.js"></script>
+</body>
+</html>
